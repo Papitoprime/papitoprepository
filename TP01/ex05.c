@@ -5,7 +5,7 @@ int main(void) {
     int somme;
     int i;
     
-    number = 11; 
+    number = -1; 
     somme = 0;
     i = 1;
     

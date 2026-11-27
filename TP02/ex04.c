@@ -18,3 +18,9 @@ void ft_pyramid(int number)
         x++;
     }
 }
+
+int main(void)
+{
+    ft_pyramid(4);
+    return (0);
+}

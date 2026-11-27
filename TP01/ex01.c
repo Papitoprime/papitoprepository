@@ -4,7 +4,7 @@ int main(void) {
     int number;
     int i;
     
-    number = 11; 
+    number = 0; 
     i = 0;
     
     while (i < number) {
