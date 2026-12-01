@@ -19,8 +19,3 @@ void ft_pyramid(int number)
     }
 }
 
-int main(void)
-{
-    ft_pyramid(4);
-    return (0);
-}

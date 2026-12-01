@@ -15,11 +15,3 @@ int ft_cumulative(int number)
     return (somme);
 }
 
-int main(void)
-{
-    int number = 65535;
-
-    printf("La somme cumulative est : %d\n", ft_cumulative(number));
-
-    return (0);
-}
