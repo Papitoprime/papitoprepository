@@ -1,17 +1,11 @@
-#include <stdio.h>
-
-int ft_cumulative(int number)
+int ft_cumulative(int number) 
 {
-    int somme;
-    int i;
+    int sum = 0;
 
-    somme = 0;
-    i = 1;
-    while (i <= number)
+    for (int i = 0; i <= number; i++)
     {
-        somme += i;
-        i++;
+        sum += i;
     }
-    return (somme);
-}
 
+    return sum;
+}
