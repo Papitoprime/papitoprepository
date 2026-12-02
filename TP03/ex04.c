@@ -1,4 +1,3 @@
-
 int ft_sqrt(int number)
 {
     int i;

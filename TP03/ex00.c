@@ -1,4 +1,3 @@
-
 int ft_power(int number, int power)
 {
     int result;

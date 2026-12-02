@@ -1,4 +1,3 @@
-
 #include <unistd.h>
 
 void ft_put_number(int number)

@@ -2,8 +2,8 @@
 
 void ft_print(void)
 {
-    char *s = "L’homme PROPOSE, Dieu DISPOSE et quand \
- le diable S’IMPOSE, l’éternel IMPOSE.\n ";
+    char *s = "Un jour, un grand sage a dit \
+ le fer aiguise le fer, et la soeur aiguise le frère.\n ";
 
     while (*s)
         write(1, s++, 1);
