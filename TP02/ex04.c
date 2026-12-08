@@ -2,12 +2,19 @@
 
 void ft_pyramid(int number)
 {
-    for (int x = 0; x <= number; x++)
+    int x;
+    int y;
+
+    x = 0;
+    while (x <= number)
     {
-        for (int y = 0; y <= x; y++)
+        y = 0;
+        while (y <= x)
         {
             printf("%d", y);
+            y++;
         }
         printf("\n");
+        x++;
     }
 }

@@ -1,24 +1,20 @@
 #include <stdio.h>
 
-void ft_print_number_len(int number) 
+void ft_print_number_len(int number)
 {
-    int count = 0;
-    int n = number;
+    int count;
+    long n;
 
+    count = 0;
+    n = number;
     if (n < 0)
-        n = n * -1;
-
-    if (n == 0) {
+        n = -n;
+    if (n == 0)
         count = 1;
-    }
-    else 
+    while (n > 0)
     {
-        while (n != 0)
-        {
-            n = n / 10;
-            count = count + 1;
-        }
+        count++;
+        n /= 10;
     }
-
     printf("%d\n", count);
 }

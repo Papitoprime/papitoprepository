@@ -1,41 +1,61 @@
 #include <stdio.h>
 
-void ft_print_even(int start, int end)
+static void ft_print_even(int start, int end)
 {
-    int has_even = 0;
-    for (int i = start; i <= end; i++)
+    int i;
+    int first;
+
+    i = start;
+    first = 1;
+    while (i <= end)
     {
         if (i % 2 == 0)
         {
-            if (has_even == 0)
+            if (first)
+            {
                 printf("Even : ");
+                first = 0;
+            }
             printf("%d", i);
-            has_even = 1;
         }
+        if (i == end)
+            break;
+        i++;
     }
-    if (has_even == 1)
-        printf("\n");
+    if (!first)
+        printf(" ");
 }
 
-void ft_print_odd(int start, int end)
+static void ft_print_odd(int start, int end)
 {
-    int has_odd = 0;
-    for (int i = start; i <= end; i++)
+    int i;
+    int first;
+
+    i = start;
+    first = 1;
+    while (i <= end)
     {
         if (i % 2 != 0)
         {
-            if (has_odd == 0)
+            if (first)
+            {
                 printf("Odd : ");
+                first = 0;
+            }
             printf("%d", i);
-            has_odd = 1;
         }
+        if (i == end)
+            break;
+        i++;
     }
-    if (has_odd == 1)
-        printf("\n");
+    if (!first)
+        printf(" ");
 }
 
 void ft_print_even_odd(int start, int end)
 {
+    if (start > end)
+        return;
     ft_print_even(start, end);
     ft_print_odd(start, end);
 }
