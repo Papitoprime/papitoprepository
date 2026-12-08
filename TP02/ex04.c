@@ -1,20 +1,20 @@
 #include <stdio.h>
 
-void ft_pyramid(int number)
+void ft_print_number_len(int number)
 {
-    int x;
-    int y;
+    int count;
+    long n;
 
-    x = 0;
-    while (x <= number)
+    count = 0;
+    n = number;
+    if (n < 0)
+        n = -n;
+    if (n == 0)
+        count = 1;
+    while (n > 0)
     {
-        y = 0;
-        while (y <= x)
-        {
-            printf("%d", y);
-            y++;
-        }
-        printf("\n");
-        x++;
+        count++;
+        n = n / 10;
     }
+    printf("%d\n", count);
 }

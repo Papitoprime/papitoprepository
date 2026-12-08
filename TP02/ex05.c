@@ -23,7 +23,7 @@ static void ft_print_even(int start, int end)
         i++;
     }
     if (!first)
-        printf(" ");
+        printf("\n");
 }
 
 static void ft_print_odd(int start, int end)
@@ -49,7 +49,7 @@ static void ft_print_odd(int start, int end)
         i++;
     }
     if (!first)
-        printf(" ");
+        printf("\n");
 }
 
 void ft_print_even_odd(int start, int end)
