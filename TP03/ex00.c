@@ -19,3 +19,5 @@ int ft_power(int number, int power)
     return (result);
 }
 
+
+

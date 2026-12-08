@@ -1,37 +1,47 @@
 #include <unistd.h>
 
-void ft_put_number(int number)
+static void ft_put_number(int number)
 {
-    char digit;
+    char digits[12];
+    int len;
 
-    if (number >= 10)
-        ft_put_number(number / 10);
-
-    digit = (number % 10) + '0';
-    write(1, &digit, 1);
+    len = 0;
+    if (number == 0)
+    {
+        write(1, "0", 1);
+        return;
+    }
+    while (number > 0)
+    {
+        digits[len] = '0' + number % 10;
+        len++;
+        number = number / 10;
+    }
+    while (len > 0)
+    {
+        len--;
+        write(1, &digits[len], 1);
+    }
 }
 
 void ft_triangle_v2(int number)
 {
-    int x;
-    int i;
+    int row;
+    int col;
 
-    x = 0;
-    while (x <= number)
+    row = 0;
+    while (row <= number)
     {
-        i = 0;
-        while (1)
+        col = 0;
+        while (col <= row)
         {
-            ft_put_number(i);
-
-            if (i == x)
-                break;
-            i++;
+            ft_put_number(col);
+            col++;
         }
-        write(1, "\n", 1);
-
-        if (x == number)
+        if (row < number)
+            write(1, "\n", 1);
+        if (row == number)
             break;
-        x++;
+        row++;
     }
 }

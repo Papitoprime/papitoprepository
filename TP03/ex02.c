@@ -2,19 +2,22 @@
 
 void ft_triangle(int number)
 {
-    int i;
-    int j;
+    int row;
+    int col;
 
-    i = 1;
-    while (i <= number)
+    row = 1;
+    while (row <= number)
     {
-        j = 0;
-        while (j < i)
+        col = 0;
+        while (col < row)
         {
             write(1, "*", 1);
-            j++;
+            col++;
         }
-        write(1, "\n", 1);
-        i++;
+        if (row < number)
+            write(1, "\n", 1);
+        if (row == number)
+            break;
+        row++;
     }
 }
